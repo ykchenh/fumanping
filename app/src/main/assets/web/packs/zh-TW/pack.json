@@ -1,0 +1,279 @@
+{
+ "id": "zh-TW",
+ "htmlLang": "zh-TW",
+ "langName": "繁體中文",
+ "appName": "福滿屏",
+ "packName": "台灣 · 春節",
+ "calendar": "cn",
+ "primary": "spring",
+ "theme": {
+  "bg0": "#2a0608",
+  "bg1": "#5c0d10",
+  "bg2": "#120203",
+  "accent": "#f3c969",
+  "text": "#fff3da",
+  "panel": "rgba(58,10,12,.94)",
+  "line": "rgba(243,201,105,.32)"
+ },
+ "fireworks": [
+  [
+   "#ff4d4a",
+   "#ff8a5c",
+   "#ffd9a0"
+  ],
+  [
+   "#ffd166",
+   "#ffe9a8",
+   "#fff8df"
+  ],
+  [
+   "#ff7a3c",
+   "#ffc15e",
+   "#fff0c9"
+  ]
+ ],
+ "firecrackers": true,
+ "effects": [
+  {
+   "id": "lantern",
+   "name": "紅燈籠",
+   "short": "燈籠",
+   "hint": "滑過燈籠，流光沿著燈繩傳開"
+  },
+  {
+   "id": "envelope",
+   "name": "紅包雨",
+   "short": "紅包雨",
+   "hint": "點一下或滑過紅包，拆出吉利數和祝福"
+  },
+  {
+   "id": "fu",
+   "name": "福字上色",
+   "short": "福字",
+   "hint": "手指滑過，點亮福字和小羊"
+  },
+  {
+   "id": "fireworks",
+   "name": "煙火鞭炮",
+   "short": "煙火",
+   "hint": "點夜空放煙火，點兩側鞭炮聽響"
+  },
+  {
+   "id": "snow",
+   "name": "瑞雪",
+   "short": "瑞雪",
+   "hint": "滑動捲起風雪，傾斜手機改變風向"
+  },
+  {
+   "id": "firecracker",
+   "name": "小朋友放鞭炮",
+   "short": "放鞭炮",
+   "hint": "點一下點燃引信，點小朋友會跳起來，滑動再丟一個"
+  }
+ ],
+ "festivals": [
+  {
+   "id": "newyear",
+   "name": "元旦",
+   "type": "solar",
+   "month": 1,
+   "day": 1,
+   "before": 1,
+   "after": 2,
+   "recommend": "fireworks",
+   "greeting": "元旦快樂"
+  },
+  {
+   "id": "laba",
+   "name": "臘八節",
+   "type": "lunar",
+   "month": 12,
+   "day": 8,
+   "before": 0,
+   "after": 0,
+   "recommend": "snow",
+   "greeting": "臘八安康"
+  },
+  {
+   "id": "xiaonian",
+   "name": "小年",
+   "type": "lunar",
+   "month": 12,
+   "day": 23,
+   "before": 0,
+   "after": 3,
+   "recommend": "lantern",
+   "greeting": "小年快樂"
+  },
+  {
+   "id": "eve",
+   "name": "除夕",
+   "type": "lunarEve",
+   "before": 1,
+   "after": 0,
+   "recommend": "fireworks",
+   "greeting": "除夕團圓"
+  },
+  {
+   "id": "spring",
+   "name": "春節",
+   "type": "lunar",
+   "month": 1,
+   "day": 1,
+   "before": 0,
+   "after": 6,
+   "recommend": "envelope",
+   "greeting": "新春快樂"
+  },
+  {
+   "id": "lantern",
+   "name": "元宵節",
+   "type": "lunar",
+   "month": 1,
+   "day": 15,
+   "before": 4,
+   "after": 1,
+   "recommend": "lantern",
+   "greeting": "元宵喜樂"
+  }
+ ],
+ "blessings": [
+  "福氣滿門，歲歲平安",
+  "三羊開泰，萬事順意",
+  "喜氣洋洋，闔家安康",
+  "燈火可親，家人常伴",
+  "心有所盼，皆能如願",
+  "五穀豐登，年年有餘",
+  "步步高升，前程似錦",
+  "笑口常開，好運常來",
+  "身體健康，精神飽滿",
+  "財源廣進，日進斗金",
+  "春風得意，花開富貴",
+  "平安喜樂，萬事勝意",
+  "和氣生財，四季長青",
+  "龍馬精神，心想事成",
+  "瑞雪豐年，人壽年豐",
+  "舊歲千般好，新年萬事興"
+ ],
+ "reward": {
+  "kind": "amount",
+  "prefix": "NT$",
+  "decimals": 0,
+  "values": [
+   66,
+   88,
+   168,
+   200,
+   266,
+   600,
+   666,
+   688,
+   888,
+   1200,
+   1688,
+   2688,
+   3600
+  ]
+ },
+ "weekdays": [
+  "日",
+  "一",
+  "二",
+  "三",
+  "四",
+  "五",
+  "六"
+ ],
+ "lunar": {
+  "months": [
+   "正月",
+   "二月",
+   "三月",
+   "四月",
+   "五月",
+   "六月",
+   "七月",
+   "八月",
+   "九月",
+   "十月",
+   "冬月",
+   "臘月"
+  ],
+  "leap": "閏",
+  "days": "cn",
+  "yearFmt": "{ganzhi}{zodiac}年",
+  "stems": "甲乙丙丁戊己庚辛壬癸",
+  "branches": "子丑寅卯辰巳午未申酉戌亥",
+  "zodiac": [
+   "鼠",
+   "牛",
+   "虎",
+   "兔",
+   "龍",
+   "蛇",
+   "馬",
+   "羊",
+   "猴",
+   "雞",
+   "狗",
+   "豬"
+  ]
+ },
+ "share": {
+  "newyearTitle": "新年快樂",
+  "newyearSub": "願新歲皆安，所念皆成",
+  "springTitle": "新春快樂",
+  "springSub": "喜氣洋洋 · 三羊開泰",
+  "chooser": "分享祝福圖"
+ },
+ "ui": {
+  "pause": "暫停",
+  "resume": "繼續",
+  "settings": "設定",
+  "share": "分享",
+  "close": "關閉",
+  "effects": "特效",
+  "packTitle": "地區與語言",
+  "packAuto": "跟隨系統",
+  "overlayOn": "開啟桌面懸浮",
+  "overlayOff": "關閉桌面懸浮",
+  "autoRecommend": "節日自動推薦特效",
+  "haptics": "震動回饋",
+  "tilt": "傾斜感應",
+  "opacity": "透明度",
+  "intensity": "動效強度",
+  "soft": "柔和",
+  "normal": "標準",
+  "vivid": "絢麗",
+  "backdrop": "煙火夜空",
+  "none": "透明",
+  "light": "輕柔",
+  "classic": "濃郁",
+  "edition": "分享圖版本",
+  "editionNewyear": "{year} 新年版",
+  "editionSpring": "{year} 春節版",
+  "rehearse": "跨年彩排（10 秒）",
+  "rehearseNote": "倒數 10 秒後放煙火，提前看看零點效果",
+  "reset": "重設目前特效",
+  "demo": "自動示範",
+  "switchHint": "左右滑動這裡切換特效",
+  "daysTo": "距{name}還有 {n} 天",
+  "today": "今天是{name}",
+  "recommended": "{name}推薦：{effect}",
+  "sharing": "正在產生祝福圖…",
+  "shareFail": "分享沒有成功，請再試一次",
+  "counterNote": "吉利數，非真實金額",
+  "completed": "福到啦",
+  "countdownTitle": "距離 {year} 年",
+  "lunarPrefix": "農曆",
+  "display": "顯示",
+  "festivalSection": "節日",
+  "counter": "已拆 {n} 個 · 累計 {total}",
+  "days": "還有 {n} 天",
+  "music": "音樂",
+  "musicSection": "背景音樂",
+  "musicApp": "全螢幕時播放",
+  "musicOverlay": "桌面懸浮時播放",
+  "extraPacks": "顯示更多國家包（日本語 · 한국어）"
+ }
+}

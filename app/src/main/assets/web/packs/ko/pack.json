@@ -1,0 +1,232 @@
+{
+ "id": "ko",
+ "htmlLang": "ko",
+ "langName": "한국어",
+ "appName": "복 가득",
+ "packName": "한국 · 설날",
+ "calendar": "kr",
+ "primary": "seollal",
+ "theme": {
+  "bg0": "#141d3a",
+  "bg1": "#23305c",
+  "bg2": "#0b1024",
+  "accent": "#f2c14e",
+  "text": "#f8f6ef",
+  "panel": "rgba(20,29,58,.95)",
+  "line": "rgba(242,193,78,.30)"
+ },
+ "fireworks": [
+  [
+   "#e0464a",
+   "#ff8d85",
+   "#fff1e8"
+  ],
+  [
+   "#3f7fd0",
+   "#8bb9f2",
+   "#f1f7ff"
+  ],
+  [
+   "#f2c14e",
+   "#ffe19a",
+   "#fffaf0"
+  ],
+  [
+   "#f5f3ea",
+   "#ffffff",
+   "#f2c14e"
+  ]
+ ],
+ "firecrackers": false,
+ "effects": [
+  {
+   "id": "bokjumeoni",
+   "name": "복주머니",
+   "short": "복주머니",
+   "hint": "복주머니를 누르거나 쓸면 덕담이 나와요"
+  },
+  {
+   "id": "saekdong",
+   "name": "오방색 연날리기",
+   "short": "오방색",
+   "hint": "화면을 쓸면 바람이 불어 연과 오색 띠가 춤춰요"
+  },
+  {
+   "id": "snow",
+   "name": "설경",
+   "short": "눈",
+   "hint": "쓸면 눈보라가 일고, 기울이면 눈의 방향이 바뀌어요"
+  },
+  {
+   "id": "fireworks",
+   "name": "새해 불꽃놀이",
+   "short": "불꽃",
+   "hint": "밤하늘을 누르면 불꽃이 터져요"
+  }
+ ],
+ "festivals": [
+  {
+   "id": "newyear",
+   "name": "새해 첫날",
+   "type": "solar",
+   "month": 1,
+   "day": 1,
+   "before": 1,
+   "after": 1,
+   "recommend": "fireworks",
+   "greeting": "새해 복 많이 받으세요"
+  },
+  {
+   "id": "seollal",
+   "name": "설날",
+   "type": "lunar",
+   "month": 1,
+   "day": 1,
+   "before": 1,
+   "after": 2,
+   "recommend": "bokjumeoni",
+   "greeting": "새해 복 많이 받으세요"
+  },
+  {
+   "id": "daeboreum",
+   "name": "정월대보름",
+   "type": "lunar",
+   "month": 1,
+   "day": 15,
+   "before": 2,
+   "after": 0,
+   "recommend": "saekdong",
+   "greeting": "정월대보름 잘 보내세요"
+  }
+ ],
+ "blessings": [
+  "새해 복 많이 받으세요",
+  "올 한 해 건강하세요",
+  "바라는 일 모두 이루어지길",
+  "웃음 가득한 한 해 되세요",
+  "가족 모두 평안하시길",
+  "좋은 인연이 함께하길",
+  "하는 일마다 술술 풀리길",
+  "행복이 넘치는 새해 되세요",
+  "만사형통하세요",
+  "날마다 좋은 날 되세요",
+  "복이 넝쿨째 들어오길",
+  "마음 따뜻한 한 해 되세요"
+ ],
+ "reward": {
+  "kind": "luck",
+  "prefix": "복 +",
+  "decimals": 0,
+  "values": [
+   1,
+   2,
+   3,
+   5,
+   7,
+   8,
+   10
+  ]
+ },
+ "weekdays": [
+  "일",
+  "월",
+  "화",
+  "수",
+  "목",
+  "금",
+  "토"
+ ],
+ "lunar": {
+  "months": [
+   "1월",
+   "2월",
+   "3월",
+   "4월",
+   "5월",
+   "6월",
+   "7월",
+   "8월",
+   "9월",
+   "10월",
+   "11월",
+   "12월"
+  ],
+  "leap": "윤",
+  "days": "num",
+  "dayFmt": "{d}일",
+  "yearFmt": "{ganzhi}년 {zodiac}띠",
+  "stems": "갑을병정무기경신임계",
+  "branches": "자축인묘진사오미신유술해",
+  "zodiac": [
+   "쥐",
+   "소",
+   "호랑이",
+   "토끼",
+   "용",
+   "뱀",
+   "말",
+   "양",
+   "원숭이",
+   "닭",
+   "개",
+   "돼지"
+  ]
+ },
+ "share": {
+  "newyearTitle": "새해 복 많이 받으세요",
+  "newyearSub": "늘 건강하고 행복하세요",
+  "springTitle": "즐거운 설날",
+  "springSub": "온 가족 모두 평안하세요",
+  "chooser": "새해 인사 공유"
+ },
+ "ui": {
+  "pause": "일시정지",
+  "resume": "계속",
+  "settings": "설정",
+  "share": "공유",
+  "close": "닫기",
+  "effects": "효과",
+  "packTitle": "지역 및 언어",
+  "packAuto": "시스템 설정 따르기",
+  "overlayOn": "홈 화면에 띄우기",
+  "overlayOff": "띄우기 끄기",
+  "autoRecommend": "명절에 맞는 효과 자동 추천",
+  "haptics": "진동",
+  "tilt": "기울기 감지",
+  "opacity": "불투명도",
+  "intensity": "움직임 세기",
+  "soft": "은은하게",
+  "normal": "보통",
+  "vivid": "화려하게",
+  "backdrop": "불꽃놀이 밤하늘",
+  "none": "투명",
+  "light": "옅게",
+  "classic": "짙게",
+  "edition": "공유 이미지 종류",
+  "editionNewyear": "{year} 새해",
+  "editionSpring": "{year} 설날",
+  "rehearse": "새해맞이 미리 보기 (10초)",
+  "rehearseNote": "10초를 센 뒤 불꽃을 터뜨려 자정 연출을 미리 보여 줘요",
+  "reset": "처음부터 다시",
+  "demo": "자동으로 보기",
+  "switchHint": "여기를 좌우로 밀어 효과 바꾸기",
+  "daysTo": "{name}까지 {n}일",
+  "today": "오늘은 {name}",
+  "recommended": "{name} 추천: {effect}",
+  "sharing": "이미지를 만드는 중…",
+  "shareFail": "공유하지 못했어요. 다시 시도해 주세요",
+  "counterNote": "덕담으로 모은 복이에요",
+  "completed": "복이 왔어요",
+  "countdownTitle": "{year}년까지",
+  "lunarPrefix": "음력",
+  "display": "화면",
+  "festivalSection": "명절",
+  "counter": "{n}개 열었어요 · {total}",
+  "days": "{n}일 남음",
+  "music": "음악",
+  "musicSection": "배경 음악",
+  "musicApp": "전체 화면에서 재생",
+  "musicOverlay": "홈 화면에 띄울 때 재생",
+  "extraPacks": "다른 나라 팩 표시 (日本語 · 한국어)"
+ }
+}

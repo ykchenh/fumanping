@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <title></title>
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+  <div id="backdrop" aria-hidden="true"></div>
+  <canvas id="stage" aria-hidden="true"></canvas>
+
+  <div id="counter" class="chip" hidden></div>
+  <div id="reward" role="status" aria-live="polite" hidden><strong></strong><span></span><small></small></div>
+  <div id="countdown" role="timer" aria-live="assertive" hidden><small></small><strong></strong><span></span></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <div id="dock">
+    <p id="festival-line"></p>
+    <div id="switcher" role="button" tabindex="0">
+      <div id="switcher-body"><img id="switcher-icon" alt="" /><b id="switcher-name"></b></div>
+      <div id="switcher-dots" aria-hidden="true"></div>
+      <small id="switcher-hint"></small>
+    </div>
+    <div class="controls">
+      <button type="button" id="btn-pause"><svg viewBox="0 0 24 24" fill="currentColor"><path id="pause-path" d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg><span></span></button>
+      <button type="button" id="btn-music" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/><path class="slash" d="M3 3l18 18"/></svg><span></span></button>
+      <button type="button" id="btn-settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg><span></span></button>
+      <button type="button" id="btn-share"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3M8 7l4-4 4 4M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg><span></span></button>
+    </div>
+  </div>
+
+  <div id="scrim" hidden></div>
+  <section id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" hidden>
+    <header><div><p id="brand"></p><h2 id="sheet-title" data-t="settings"></h2></div><button type="button" id="btn-close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+    <div class="scroll">
+      <h3 data-t="festivalSection"></h3>
+      <div id="festival-now"><b></b><span></span></div>
+      <ul id="festival-list"></ul>
+      <label class="row"><span data-t="autoRecommend"></span><input type="checkbox" id="opt-autoRecommend" /></label>
+      <div class="row stack"><span data-t="edition"></span><div class="seg" data-key="shareEdition"><button type="button" data-val="newyear"></button><button type="button" data-val="spring"></button></div></div>
+      <button type="button" id="btn-rehearse" class="wide gold" data-t="rehearse"></button>
+      <p class="note" data-t="rehearseNote"></p>
+
+      <h3 data-t="effects"></h3>
+      <div id="effect-grid"></div>
+      <button type="button" id="btn-overlay" class="wide"></button>
+      <div class="pair"><button type="button" id="btn-demo" class="ghost" data-t="demo"></button><button type="button" id="btn-reset" class="ghost" data-t="reset"></button></div>
+
+      <h3 data-t="musicSection"></h3>
+      <label class="row"><span data-t="musicApp"></span><input type="checkbox" id="opt-musicApp" /></label>
+      <label class="row"><span data-t="musicOverlay"></span><input type="checkbox" id="opt-musicOverlay" /></label>
+
+      <h3 data-t="display"></h3>
+      <div class="row stack"><span data-t="intensity"></span><div class="seg" data-key="intensity"><button type="button" data-val="soft" data-t="soft"></button><button type="button" data-val="normal" data-t="normal"></button><button type="button" data-val="vivid" data-t="vivid"></button></div></div>
+      <div class="row stack"><span data-t="backdrop"></span><div class="seg" data-key="fireworksBackdrop"><button type="button" data-val="none" data-t="none"></button><button type="button" data-val="soft" data-t="light"></button><button type="button" data-val="classic" data-t="classic"></button></div></div>
+      <label class="row stack"><span><span data-t="opacity"></span> <output id="opacity-out"></output></span><input type="range" id="opt-opacity" min="25" max="100" step="5" /></label>
+      <label class="row"><span data-t="haptics"></span><input type="checkbox" id="opt-haptics" /></label>
+      <label class="row"><span data-t="tilt"></span><input type="checkbox" id="opt-tilt" /></label>
+
+      <h3 data-t="packTitle"></h3>
+      <div id="pack-list"></div>
+      <label class="row"><span data-t="extraPacks"></span><input type="checkbox" id="opt-extraPacks" /></label>
+    </div>
+  </section>
+
+  <script src="core/lunar.js"></script>
+  <script src="core/festival.js"></script>
+  <script src="packs/packs.js"></script>
+  <script src="core/sprites.js"></script>
+  <script src="core/engine.js"></script>
+  <script src="effects/falling.js"></script>
+  <script src="effects/strings.js"></script>
+  <script src="effects/fireworks.js"></script>
+  <script src="effects/firecracker.js"></script>
+  <script src="effects/coloring.js"></script>
+  <script src="effects/hinode.js"></script>
+  <script src="effects/saekdong.js"></script>
+  <script src="core/newyear.js"></script>
+  <script src="core/share.js"></script>
+  <script src="core/music.js"></script>
+  <script src="core/app.js"></script>
+</body>
+</html>

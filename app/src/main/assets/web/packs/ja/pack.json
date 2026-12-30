@@ -1,0 +1,215 @@
+{
+ "id": "ja",
+ "htmlLang": "ja",
+ "langName": "日本語",
+ "appName": "福いっぱい",
+ "packName": "日本 · お正月",
+ "calendar": "cn",
+ "primary": "shogatsu",
+ "theme": {
+  "bg0": "#10241f",
+  "bg1": "#1d3a31",
+  "bg2": "#0a1613",
+  "accent": "#d8b765",
+  "text": "#f7f4ea",
+  "panel": "rgba(16,36,31,.95)",
+  "line": "rgba(216,183,101,.30)"
+ },
+ "fireworks": [
+  [
+   "#fffdf5",
+   "#f3ead0",
+   "#d8b765"
+  ],
+  [
+   "#d8b765",
+   "#efdca4",
+   "#fffdf5"
+  ],
+  [
+   "#5f9a80",
+   "#a9cdb9",
+   "#fffdf5"
+  ]
+ ],
+ "firecrackers": false,
+ "effects": [
+  {
+   "id": "hinode",
+   "name": "初日の出",
+   "short": "初日の出",
+   "hint": "上へなぞると日が昇り、横になぞると注連縄が揺れます"
+  },
+  {
+   "id": "kadomatsu",
+   "name": "門松の彩り",
+   "short": "門松",
+   "hint": "指でなぞって門松と注連縄に色を入れましょう"
+  },
+  {
+   "id": "snow",
+   "name": "雪見",
+   "short": "雪",
+   "hint": "なぞると風が起こり、傾けると雪の向きが変わります"
+  },
+  {
+   "id": "fireworks",
+   "name": "新年花火",
+   "short": "花火",
+   "hint": "夜空をタップすると花火が上がります"
+  }
+ ],
+ "festivals": [
+  {
+   "id": "omisoka",
+   "name": "大晦日",
+   "type": "solar",
+   "month": 12,
+   "day": 31,
+   "before": 3,
+   "after": 0,
+   "recommend": "kadomatsu",
+   "greeting": "よいお年を"
+  },
+  {
+   "id": "shogatsu",
+   "name": "お正月",
+   "type": "solar",
+   "month": 1,
+   "day": 1,
+   "before": 0,
+   "after": 2,
+   "recommend": "hinode",
+   "greeting": "あけましておめでとうございます"
+  },
+  {
+   "id": "matsunouchi",
+   "name": "松の内",
+   "type": "solar",
+   "month": 1,
+   "day": 7,
+   "before": 3,
+   "after": 0,
+   "recommend": "kadomatsu",
+   "greeting": "本年もよろしくお願いいたします"
+  }
+ ],
+ "blessings": [
+  "笑う門には福来る",
+  "今年もよい一年になりますように",
+  "一陽来復、よき兆しの一年に",
+  "無病息災、健やかな毎日を",
+  "家内安全、笑顔の絶えない家に",
+  "松のように、変わらぬ健やかさを",
+  "初日のように明るい一年を",
+  "心穏やかな日々が続きますように",
+  "よいご縁に恵まれますように",
+  "千里の道も一歩から",
+  "一富士二鷹三茄子",
+  "実り多き一年となりますように"
+ ],
+ "reward": null,
+ "weekdays": [
+  "日",
+  "月",
+  "火",
+  "水",
+  "木",
+  "金",
+  "土"
+ ],
+ "lunar": {
+  "months": [
+   "1月",
+   "2月",
+   "3月",
+   "4月",
+   "5月",
+   "6月",
+   "7月",
+   "8月",
+   "9月",
+   "10月",
+   "11月",
+   "12月"
+  ],
+  "leap": "閏",
+  "days": "num",
+  "dayFmt": "{d}日",
+  "yearFmt": "{zodiac}年",
+  "stems": "甲乙丙丁戊己庚辛壬癸",
+  "branches": "子丑寅卯辰巳午未申酉戌亥",
+  "zodiac": [
+   "子",
+   "丑",
+   "寅",
+   "卯",
+   "辰",
+   "巳",
+   "午",
+   "未",
+   "申",
+   "酉",
+   "戌",
+   "亥"
+  ],
+  "zodiacSolar": true
+ },
+ "share": {
+  "newyearTitle": "謹賀新年",
+  "newyearSub": "本年もよろしくお願いいたします",
+  "springTitle": "迎春",
+  "springSub": "よき一年となりますように",
+  "chooser": "年賀画像を共有"
+ },
+ "ui": {
+  "pause": "一時停止",
+  "resume": "再開",
+  "settings": "設定",
+  "share": "共有",
+  "close": "閉じる",
+  "effects": "エフェクト",
+  "packTitle": "地域と言語",
+  "packAuto": "システムに合わせる",
+  "overlayOn": "ホーム画面に重ねて表示",
+  "overlayOff": "重ね表示を終了",
+  "autoRecommend": "季節のエフェクトを自動で選ぶ",
+  "haptics": "振動",
+  "tilt": "傾きセンサー",
+  "opacity": "不透明度",
+  "intensity": "動きの強さ",
+  "soft": "ひかえめ",
+  "normal": "標準",
+  "vivid": "はなやか",
+  "backdrop": "花火の夜空",
+  "none": "透明",
+  "light": "うすめ",
+  "classic": "濃いめ",
+  "edition": "共有画像の種類",
+  "editionNewyear": "{year} 謹賀新年",
+  "editionSpring": "{year} 迎春",
+  "rehearse": "年越しリハーサル（10秒）",
+  "rehearseNote": "10秒数えて花火を上げ、年越しの演出を確かめます",
+  "reset": "最初からやり直す",
+  "demo": "自動で見る",
+  "switchHint": "ここを左右になぞって切り替え",
+  "daysTo": "{name}まであと{n}日",
+  "today": "本日は{name}です",
+  "recommended": "{name}のおすすめ：{effect}",
+  "sharing": "画像を作成しています…",
+  "shareFail": "共有できませんでした。もう一度お試しください",
+  "counterNote": "",
+  "completed": "できあがり",
+  "countdownTitle": "{year}年まで",
+  "lunarPrefix": "旧暦",
+  "display": "表示",
+  "festivalSection": "季節",
+  "counter": "",
+  "days": "あと{n}日",
+  "music": "音楽",
+  "musicSection": "BGM",
+  "musicApp": "全画面で再生",
+  "musicOverlay": "重ね表示中に再生",
+  "extraPacks": "ほかの国のパックを表示（日本語・한국어）"
+ }
+}
