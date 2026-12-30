@@ -147,6 +147,16 @@ for s in kids lantern envelope finale; do CHROME=<chrome 路径> node tools/prom
 FFMPEG=<ffmpeg 路径> sh tools/promo_video.sh <临时目录> promo/fumanping-promo.mp4
 ```
 
+## 隐私与安全
+
+- **不联网**：清单中不申请 `INTERNET` 权限，应用无法访问网络。没有统计、广告或崩溃上报，依赖只有 AndroidX 官方库（core-ktx、webkit）。
+- **权限最小化**：仅悬浮窗、前台服务、通知、振动，均为功能必需；不申请定位、通讯录、相册、麦克风等敏感权限。悬浮窗权限只在用户主动开启悬浮模式时才引导授予。
+- **WebView 只加载包内素材**：关闭了文件与内容访问（`allowFileAccess` / `allowContentAccess` 均为 false），没有远程页面入口。JS 桥只暴露设置读写、振动、陀螺仪开关、悬浮开关和分享图片六个方法，写入的设置逐项做白名单校验与数值钳制。
+- **分享走私有缓存**：分享图写在应用私有 cache 目录，经 FileProvider 以只读 URI 授权给接收应用，开放路径仅 `share/` 一个目录。
+- **组件不对外暴露**：除主界面外，服务、广播接收器与 FileProvider 均 `exported=false`；通知的 PendingIntent 均为不可变（IMMUTABLE）。
+- **无动态代码**：不动态加载 dex、不执行 shell 命令、不反射调用隐藏 API；JS 侧不使用 `eval` / `innerHTML`。
+- 设置（透明度、语言包等）保存在本机 SharedPreferences，并随系统备份（`allowBackup`）；不含账号或个人数据。Release APK 目前为调试签名，正式分发请换用自己的发布密钥。
+
 ## 许可证
 
 MIT，见 [LICENSE](LICENSE)。
